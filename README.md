@@ -1,16 +1,14 @@
-## Hi there 👋
-
-<!--
-**bmdzoe/bmdzoe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 👋 Hi, I'm @bmdzoe on here, Benjamin Dulcio according to my KSU student ID
+- 👀 I'm interested in gaming, sports, movies, and yeah — coding too
+- 🔧 I'm a problem solver at heart. Give me something broken and I'll figure it out
+- 🌱 I'm currently leveling up in React, Next.js, and cloud development
+- 🚀 I built **CineVault** — a full-stack movie tracking app with Flask, React & PostgreSQL
+  - Netflix-style UI, Google OAuth, live trailers, watchlists & reviews
+  - Live at → [cinevault-production-d7f5.up.railway.app](https://cinevault-production-d7f5.up.railway.app)
+- 💞️ I'm looking to collaborate on full-stack or backend projects — hit me up
+- 📫 How to reach me:
+  - EMAIL: **dulciobenjamin@gmail.com**
+  - LINKEDIN: **https://www.linkedin.com/in/benjamin-dulcio**
+- 😄 Pronouns: Him
+- ⚡ Fun fact: I built an entire movie platform just because I wanted to track what I watch
+- 🌐 Check out my Portfolio → **[bmdzoe.github.io](https://bmdzoe.github.io)**
